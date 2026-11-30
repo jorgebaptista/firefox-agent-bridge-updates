@@ -171,6 +171,11 @@
           "version": "1.3.37",
           "update_link": "https://jorgebaptista.github.io/firefox-agent-bridge-updates/xpi/firefox_agent_bridge-1.3.37.xpi",
           "update_hash": "sha256:11eec309118dcee317d6cd2a925448c5cf1c15e1447819f1908071eb3c7e8481"
+        },
+        {
+          "version": "1.3.38",
+          "update_link": "https://jorgebaptista.github.io/firefox-agent-bridge-updates/xpi/firefox_agent_bridge-1.3.38.xpi",
+          "update_hash": "sha256:1d2ac55a0c2246da9c2d2c64ac0809cdffbd3b583c4c8820a8bf8af6f1ea9e93"
         }
       ]
     }
